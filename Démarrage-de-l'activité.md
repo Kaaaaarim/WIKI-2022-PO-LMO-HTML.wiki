@@ -6,7 +6,7 @@ C'est la méthode principale de lancement. On utilise une fonctionnalité `kiosk
 Sur les NUC mis à disposition, il devrait se trouver sur le bureau un lien direct vers le site en mode kiosk.
 Si il n'est pas disponible, suivez les étapes suivantes :
 * Ouvrez l'invite de commande allez dans le répertoire du navigateur `firefox` en utilisant la commande : `cd "C:\Program Files\Mozilla Firefox"`.
-* Lancement de la fenêtre en mode kiosk : `firefox.exe -klosk -private-window html-mars.divtec.ch`.
+* Lancement de la fenêtre en mode kiosk : `firefox.exe -kiosk -private-window html-mars.divtec.ch`.
 
 Normalement, votre fenêtre est ouverte en plein écran avec la page de connexion.
 
